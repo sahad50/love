@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>তোমার ভাগ্যগণনা করো</title>
+<meta name="claude:search" content="A Bangla interactive fortune-telling page for Summa that secretly becomes a marriage proposal. Pick three tarot-style cards to read past, present and future, then flip a hidden final card that asks the question, with three kind answers and a ring celebration. Night sky, floating hearts. Also known as a tarot card proposal or surprise proposal page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<div id="hearts" aria-hidden="true"></div>
+<main>
+<section class="scene" id="s0">
+<div class="big" aria-hidden="true">🔮</div>
+<h1 id="t0"></h1>
+<p class="soft">আজ রাতে তারারা তোমার ভবিষ্যৎ বলবে। মন দিয়ে তিনটা কার্ড বেছে নাও।</p>
+<input class="nm" id="nm" maxlength="24" placeholder="তোমার নাম লেখো" autocomplete="off" aria-label="তোমার নাম">
+<br><button class="go" id="b0">শুরু করি</button>
+</section>
+<section class="scene" id="s1" hidden>
+<p class="soft" id="left"></p>
+<div class="deck" id="deck"></div>
+<div class="read" id="read" aria-live="polite"></div>
+<button class="go" id="b1" hidden>শেষের গোপন কার্ড →</button>
+</section>
+<section class="scene" id="s2" hidden>
+<p class="soft">একটা কার্ড লুকানো ছিল। ছুঁয়ে দেখো…</p>
+<div class="flip" id="flip">
+<div class="inner">
+<button class="face front" id="reveal" aria-label="গোপন কার্ড উল্টাও"><span class="star">✦</span><span>গোপন কার্ড</span></button>
+<div class="face back">
+<p id="sec"></p>
+<h2 id="ask"></h2>
+<div class="ans">
+<button class="go" id="yes">১. হ্যাঁ ❤️</button>
+<button class="go" id="sure">২. অবশ্যই 💖</button>
+<button class="go" id="why">৩. কেন নয়? 😄</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="scene" id="s3" hidden>
+<div class="big" id="emo" aria-hidden="true"></div>
+<h2 id="res"></h2>
+<div class="invite" id="invite"><small>আমাদের নতুন গল্পের শুরু</small><b id="pair"></b></div>
+<button class="go ghost" id="again">আবার দেখো</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
